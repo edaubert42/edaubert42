@@ -1,4 +1,4 @@
-<img src="banner.svg" alt="Edouard Aubert, Applied AI Engineer in Paris. I put LLMs into real processes, then measure what they miss and fix it. Animation: a human sends issues, agents work them in parallel, a broken CI run goes through a fixer and a learner, the human merges, and the eval bench turns misses into fixes." width="100%">
+<img src="banner.svg" alt="Edouard Aubert, AI Engineer in Paris. I put LLMs into real processes, then measure what they miss and fix it. Animation: a human sends issues, agents work them in parallel, a broken CI run goes through a fixer and a learner, the human merges, and the eval bench turns misses into fixes." width="100%">
 
 <p>
   <a href="https://www.linkedin.com/in/edouard-aubert"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-edouard--aubert-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
