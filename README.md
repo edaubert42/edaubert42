@@ -12,22 +12,27 @@ I like taking a project end to end, from the first talk with users to production
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://www.trustyfile.com"><img width="100%" src="https://github.com/edaubert42/trustyfile/raw/main/docs/demo.gif" alt="TrustyFile analyzing a tampered sample invoice"></a>
-      <h3><a href="https://github.com/edaubert42/trustyfile">TrustyFile</a> · <a href="https://www.trustyfile.com">trustyfile.com</a></h3>
-      Detects tampered invoices with 14 forensic modules and one trust score. In production, 1,400+ visits a month.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://applai-production-5a4220b3.up.railway.app"><img width="100%" src="https://github.com/edaubert42/applai/raw/main/docs/demo.gif" alt="applAI's demo: a search across several job sites, one offer in short with its pros and cons, each application's step, the check of the filled form and final validation"></a>
-      <h3><a href="https://github.com/edaubert42/applai">applAI</a> · <a href="https://applai-production-5a4220b3.up.railway.app">live demo</a></h3>
-      Agents find job offers, draft letters and fill the forms. Each step earns its autonomy: it runs on its own only once I stop correcting it, and every agent is scored on a fixed test set. Nothing is sent without my click.
+    <td width="55%"><a href="https://www.trustyfile.com"><img width="100%" src="https://github.com/edaubert42/trustyfile/raw/main/docs/demo.gif" alt="TrustyFile analyzing a tampered sample invoice"></a></td>
+    <td width="45%">
+      <h3>TrustyFile</h3>
+      <p>Detects tampered invoices with 14 forensic modules and one trust score. In production, 1,400+ visits a month.</p>
+      <p><a href="https://github.com/edaubert42/trustyfile">Code</a> · <a href="https://www.trustyfile.com">trustyfile.com</a></p>
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
-      <a href="https://github.com/edaubert42/askmystuff"><img width="100%" src="askmystuff.svg" alt="askmystuff: the same question about a device goes two ways, the 5 best chunks of its manual (hybrid search) or the whole manual, and both answers are scored on correctness, latency and cost over 40 questions"></a>
-      <h3><a href="https://github.com/edaubert42/askmystuff">askmystuff</a> · work in progress</h3>
-      Does a device manual still need RAG when the whole manual fits in the prompt? Same questions, same manuals, same model, two ways to build the prompt, measured on correctness, latency and cost. Hybrid search (pgvector + full-text, RRF) is built; the 40-question eval comes next.
+    <td width="55%"><a href="https://applai-production-5a4220b3.up.railway.app"><img width="100%" src="https://github.com/edaubert42/applai/raw/main/docs/demo.gif" alt="applAI's demo: a search across several job sites, one offer in short with its pros and cons, each application's step, the check of the filled form and final validation"></a></td>
+    <td width="45%">
+      <h3>applAI</h3>
+      <p>Agents find job offers, draft letters and fill the forms. Each step earns its autonomy: it runs on its own only once I stop correcting it, and every agent is scored on a fixed test set. Nothing is sent without my click.</p>
+      <p><a href="https://github.com/edaubert42/applai">Code</a> · <a href="https://applai-production-5a4220b3.up.railway.app">Live demo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="55%"><a href="https://github.com/edaubert42/askmystuff"><img width="100%" src="askmystuff.gif" alt="askmystuff's demo page mock-up: a question about a printer, the device detected, the answer citing manual pages with the time and cost of each stage, then a question the manual does not cover"></a></td>
+    <td width="45%">
+      <h3>askmystuff</h3>
+      <p>Ask a question about one of your devices, get an answer that cites the manual and the page. It measures whether RAG still pays off when the whole manual fits in the prompt: same 40 questions, same model, correctness, latency and cost.</p>
+      <p><a href="https://github.com/edaubert42/askmystuff">Code</a></p>
     </td>
   </tr>
 </table>
