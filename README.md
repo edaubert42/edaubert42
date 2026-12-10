@@ -23,6 +23,13 @@ I like taking a project end to end, from the first talk with users to production
       Agents find job offers, draft letters and fill the forms. Each step earns its autonomy: it runs on its own only once I stop correcting it, and every agent is scored on a fixed test set. Nothing is sent without my click.
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/edaubert42/askmystuff"><img width="100%" src="askmystuff.svg" alt="askmystuff: the same question about a device goes two ways, the 5 best chunks of its manual (hybrid search) or the whole manual, and both answers are scored on correctness, latency and cost over 40 questions"></a>
+      <h3><a href="https://github.com/edaubert42/askmystuff">askmystuff</a> · work in progress</h3>
+      Does a device manual still need RAG when the whole manual fits in the prompt? Same questions, same manuals, same model, two ways to build the prompt, measured on correctness, latency and cost. Hybrid search (pgvector + full-text, RRF) is built; the 40-question eval comes next.
+    </td>
+  </tr>
 </table>
 
 ## Before
