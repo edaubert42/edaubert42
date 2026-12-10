@@ -18,8 +18,8 @@ I like taking a project end to end, from the first talk with users to production
       Detects tampered invoices with 14 forensic modules and one trust score. In production, 1,400+ visits a month.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/edaubert42/applai"><img width="100%" src="applai-demo.gif" alt="ApplAI's review screen: offers scored by an agent, the candidate decides with one key"></a>
-      <h3><a href="https://github.com/edaubert42/applai">ApplAI</a></h3>
+      <a href="https://applai-production-5a4220b3.up.railway.app"><img width="100%" src="https://github.com/edaubert42/applai/raw/main/docs/demo.gif" alt="ApplAI's demo: a search across several job sites, one offer in short with its pros and cons, each application's step, the check of the filled form and final validation"></a>
+      <h3><a href="https://github.com/edaubert42/applai">ApplAI</a> · <a href="https://applai-production-5a4220b3.up.railway.app">live demo</a></h3>
       Agents find job offers, draft letters and fill the forms. Each step earns its autonomy: it runs on its own only once I stop correcting it, and every agent is scored on a fixed test set. Nothing is sent without my click.
     </td>
   </tr>
